@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "open-design-ui-brief-pdf2md-plus-mqnhzko1",
+  "title": "Open Design UI Brief: PDF2MD PLUS",
+  "version": "0.1.0",
+  "description": "Name: PDF2MD PLUS Type: Desktop app UI/UX prototype Design owner: Open Design Core/backend owner: Hermes/PDF2MD PLUS core pipeline",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
