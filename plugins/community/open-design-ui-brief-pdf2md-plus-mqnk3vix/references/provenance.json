@@ -1,0 +1,33 @@
+{
+  "candidateId": "b7eec9e1-f2e2-4eac-a3ea-06266aef3e13",
+  "projectId": "27f0dec1-1a8e-4651-9e12-df1cee0ecebf",
+  "runId": "953f2172-e71a-4efd-8c9b-bfba70c4f972",
+  "conversationId": "e63e0aa4-b04e-49a8-bce9-57652a48a80e",
+  "provenance": {
+    "summary": "Detected from plugin-source/open-design-ui-brief-pdf2md-plus-mqnhzko1/references/source-1-mqnhyl1r-OPEN_DESIGN_UI_BRIEF.md, plugin-source/open-design-ui-brief-pdf2md-plus-mqnhzko1/SKILL.md, mqnhyl1r-OPEN_DESIGN_UI_BRIEF.md after a successful run.",
+    "detectedAt": 1782031631465
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "plugin-source/open-design-ui-brief-pdf2md-plus-mqnhzko1/references/source-1-mqnhyl1r-OPEN_DESIGN_UI_BRIEF.md",
+      "label": "plugin-source/open-design-ui-brief-pdf2md-plus-mqnhzko1/references/source-1-mqnhyl1r-OPEN_DESIGN_UI_BRIEF.md",
+      "size": 5446,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/open-design-ui-brief-pdf2md-plus-mqnhzko1/SKILL.md",
+      "label": "plugin-source/open-design-ui-brief-pdf2md-plus-mqnhzko1/SKILL.md",
+      "size": 5541,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "mqnhyl1r-OPEN_DESIGN_UI_BRIEF.md",
+      "label": "mqnhyl1r-OPEN_DESIGN_UI_BRIEF.md",
+      "size": 5446,
+      "copied": true
+    }
+  ]
+}
